@@ -1,0 +1,6 @@
+{
+      "UriChecker": {
+        "component": "UriChecker",
+        "composition": "children"
+    }    
+}

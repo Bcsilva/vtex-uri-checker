@@ -1,0 +1,12 @@
+{
+    // a little example to render a component wether the product page url contains "skuId" (that means there's a sku selected)
+  "UriChecker#sku-selected":{
+    "props":{
+        "uris": ["skuId"],
+        "rule": "include"
+    },
+    "children":[
+        //your component here
+    ]
+  },    
+}
